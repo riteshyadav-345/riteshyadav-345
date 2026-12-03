@@ -108,16 +108,14 @@ LEARNING PIPELINE
   <img width="80%" src="https://streak-stats.demolab.com/?user=riteshyadav-345&hide_border=true&background=101525&stroke=30364A&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8" alt="Contribution streak" />
   <br/>
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=riteshyadav-345&bg_color=101525&color=00E5FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" />
-</div><!-- SNAKE_START: Uncomment after the snake workflow successfully runs.
-## `06 / CONTRIBUTION_ENGINE`
+</div>06 / CONTRIBUTION_ENGINE
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/riteshyadav-345/riteshyadav-345/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/riteshyadav-345/riteshyadav-345/output/github-contribution-grid-snake.svg" />
   <img width="100%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/riteshyadav-345/riteshyadav-345/output/github-contribution-grid-snake.svg" />
 </picture>
-</div>
-SNAKE_END -->06 / OPEN_CHANNEL
+</div>07 / OPEN_CHANNEL
 <div align="center">Interested in AI, cloud systems, DSA or building something useful?
 
 <a href="https://www.linkedin.com/in/ritesh-yadav-345x/"><img src="https://img.shields.io/badge/LET'S_CONNECT-00E5FF?style=for-the-badge&logo=linkedin&logoColor=101525" alt="Connect on LinkedIn" /></a>
